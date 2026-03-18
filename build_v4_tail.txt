@@ -1,0 +1,1000 @@
+﻿Skipping task ':react-native-svg:preBuild' as it has no actions.
+Resolve mutations for :react-native-vector-icons:generateCodegenSchemaFromJavaScript (Thread[Execution worker Thread 5,5,main]) started.
+:react-native-vector-icons:generateCodegenSchemaFromJavaScript (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :react-native-vector-icons:generateCodegenSchemaFromJavaScript UP-TO-DATE
+Caching disabled for task ':react-native-vector-icons:generateCodegenSchemaFromJavaScript' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Skipping task ':react-native-vector-icons:generateCodegenSchemaFromJavaScript' as it is up-to-date.
+Resolve mutations for :react-native-vector-icons:generateCodegenArtifactsFromSchema (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vector-icons:generateCodegenArtifactsFromSchema (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vector-icons:generateCodegenArtifactsFromSchema UP-TO-DATE
+Caching disabled for task ':react-native-vector-icons:generateCodegenArtifactsFromSchema' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Skipping task ':react-native-vector-icons:generateCodegenArtifactsFromSchema' as it is up-to-date.
+Resolve mutations for :react-native-vector-icons:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vector-icons:preBuild (Thread[included builds,5,main]) started.
+
+> Task :react-native-vector-icons:preBuild UP-TO-DATE
+Skipping task ':react-native-vector-icons:preBuild' as it has no actions.
+Resolve mutations for :react-native-vision-camera:generateCodegenSchemaFromJavaScript (Thread[included builds,5,main]) started.
+:react-native-vision-camera:generateCodegenSchemaFromJavaScript (Thread[included builds,5,main]) started.
+
+> Task :react-native-vision-camera:generateCodegenSchemaFromJavaScript UP-TO-DATE
+Caching disabled for task ':react-native-vision-camera:generateCodegenSchemaFromJavaScript' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Skipping task ':react-native-vision-camera:generateCodegenSchemaFromJavaScript' as it is up-to-date.
+Resolve mutations for :react-native-vision-camera:generateCodegenArtifactsFromSchema (Thread[included builds,5,main]) started.
+:react-native-vision-camera:generateCodegenArtifactsFromSchema (Thread[included builds,5,main]) started.
+
+> Task :react-native-vision-camera:generateCodegenArtifactsFromSchema UP-TO-DATE
+Caching disabled for task ':react-native-vision-camera:generateCodegenArtifactsFromSchema' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Skipping task ':react-native-vision-camera:generateCodegenArtifactsFromSchema' as it is up-to-date.
+Resolve mutations for :react-native-vision-camera:prepareHeaders (Thread[included builds,5,main]) started.
+:react-native-vision-camera:prepareHeaders (Thread[included builds,5,main]) started.
+
+> Task :react-native-vision-camera:prepareHeaders UP-TO-DATE
+Caching disabled for task ':react-native-vision-camera:prepareHeaders' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':react-native-vision-camera:prepareHeaders' as it is up-to-date.
+Resolve mutations for :react-native-vision-camera:preBuild (Thread[included builds,5,main]) started.
+:react-native-vision-camera:preBuild (Thread[included builds,5,main]) started.
+
+> Task :react-native-vision-camera:preBuild UP-TO-DATE
+Skipping task ':react-native-vision-camera:preBuild' as it has no actions.
+Resolve mutations for :react-native-worklets:assertMinimalReactNativeVersionTask (Thread[included builds,5,main]) started.
+:react-native-worklets:assertMinimalReactNativeVersionTask (Thread[included builds,5,main]) started.
+
+> Task :react-native-worklets:assertMinimalReactNativeVersionTask
+Caching disabled for task ':react-native-worklets:assertMinimalReactNativeVersionTask' because:
+  Build cache is disabled
+Task ':react-native-worklets:assertMinimalReactNativeVersionTask' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Starting process 'command 'node''. Working directory: C:\dev\LocalAi\LocalAi\node_modules\react-native-worklets\android Command: node ./../scripts/validate-react-native-version.js 0.82.1
+Successfully started process 'command 'node''
+Resolve mutations for :react-native-worklets:assertNewArchitectureEnabledTask (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:assertNewArchitectureEnabledTask (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:assertNewArchitectureEnabledTask SKIPPED
+Skipping task ':react-native-worklets:assertNewArchitectureEnabledTask' as task onlyIf 'Task satisfies onlyIf closure' is false.
+Resolve mutations for :react-native-worklets:generateCodegenSchemaFromJavaScript (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:generateCodegenSchemaFromJavaScript (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:generateCodegenSchemaFromJavaScript UP-TO-DATE
+Caching disabled for task ':react-native-worklets:generateCodegenSchemaFromJavaScript' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Skipping task ':react-native-worklets:generateCodegenSchemaFromJavaScript' as it is up-to-date.
+Resolve mutations for :react-native-worklets:generateCodegenArtifactsFromSchema (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:generateCodegenArtifactsFromSchema (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:generateCodegenArtifactsFromSchema UP-TO-DATE
+Caching disabled for task ':react-native-worklets:generateCodegenArtifactsFromSchema' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Skipping task ':react-native-worklets:generateCodegenArtifactsFromSchema' as it is up-to-date.
+Resolve mutations for :react-native-worklets:prepareWorkletsHeadersForPrefabs (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:prepareWorkletsHeadersForPrefabs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:prepareWorkletsHeadersForPrefabs UP-TO-DATE
+Caching disabled for task ':react-native-worklets:prepareWorkletsHeadersForPrefabs' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':react-native-worklets:prepareWorkletsHeadersForPrefabs' as it is up-to-date.
+Resolve mutations for :react-native-worklets:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:preBuild
+Skipping task ':react-native-worklets:preBuild' as it has no actions.
+Resolve mutations for :app:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:app:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:preBuild
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[Execution worker Thread 3,5,main]) started.
+:app:preDebugBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:preDebugBuild
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[Execution worker Thread 3,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 3,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :app:generateDebugBuildConfig (Thread[Execution worker Thread 3,5,main]) started.
+:app:generateDebugBuildConfig (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+Caching disabled for task ':app:generateDebugBuildConfig' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugBuildConfig' as it is up-to-date.
+Resolve mutations for :dr.pogodin_react-native-fs:preDebugBuild (Thread[Execution worker Thread 3,5,main]) started.
+:dr.pogodin_react-native-fs:preDebugBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :dr.pogodin_react-native-fs:preDebugBuild UP-TO-DATE
+Skipping task ':dr.pogodin_react-native-fs:preDebugBuild' as it has no actions.
+Resolve mutations for :dr.pogodin_react-native-fs:writeDebugAarMetadata (Thread[Execution worker Thread 3,5,main]) started.
+:dr.pogodin_react-native-fs:writeDebugAarMetadata (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :dr.pogodin_react-native-fs:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':dr.pogodin_react-native-fs:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':dr.pogodin_react-native-fs:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :dr.pogodin_react-native-fs) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :llama.rn:preDebugBuild (Thread[Execution worker Thread 7,5,main]) started.
+:llama.rn:preDebugBuild (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :llama.rn:preDebugBuild UP-TO-DATE
+Skipping task ':llama.rn:preDebugBuild' as it has no actions.
+Resolve mutations for :llama.rn:writeDebugAarMetadata (Thread[Execution worker Thread 7,5,main]) started.
+:llama.rn:writeDebugAarMetadata (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :llama.rn:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':llama.rn:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':llama.rn:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :llama.rn) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :nozbe_watermelondb:preDebugBuild (Thread[Execution worker Thread 7,5,main]) started.
+:nozbe_watermelondb:preDebugBuild (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :nozbe_watermelondb:preDebugBuild UP-TO-DATE
+Skipping task ':nozbe_watermelondb:preDebugBuild' as it has no actions.
+Resolve mutations for :nozbe_watermelondb:writeDebugAarMetadata (Thread[Execution worker Thread 7,5,main]) started.
+:nozbe_watermelondb:writeDebugAarMetadata (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :nozbe_watermelondb:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':nozbe_watermelondb:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':nozbe_watermelondb:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :nozbe_watermelondb) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :react-native-async-storage_async-storage:preDebugBuild (Thread[Execution worker Thread 10,5,main]) started.
+:react-native-async-storage_async-storage:preDebugBuild (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :react-native-async-storage_async-storage:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-async-storage_async-storage:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-async-storage_async-storage:writeDebugAarMetadata (Thread[Execution worker Thread 10,5,main]) started.
+:react-native-async-storage_async-storage:writeDebugAarMetadata (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-async-storage_async-storage:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-async-storage_async-storage:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-async-storage_async-storage) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :react-native-clipboard_clipboard:preDebugBuild (Thread[Execution worker Thread 10,5,main]) started.
+:react-native-clipboard_clipboard:preDebugBuild (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :react-native-clipboard_clipboard:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-clipboard_clipboard:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-clipboard_clipboard:writeDebugAarMetadata (Thread[Execution worker Thread 9,5,main]) started.
+:react-native-clipboard_clipboard:writeDebugAarMetadata (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :react-native-clipboard_clipboard:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-clipboard_clipboard:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-clipboard_clipboard:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-clipboard_clipboard) (Thread[Execution worker Thread 9,5,main]) started.
+Resolve mutations for :react-native-community_slider:preDebugBuild (Thread[Execution worker Thread 9,5,main]) started.
+:react-native-community_slider:preDebugBuild (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :react-native-community_slider:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-community_slider:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-community_slider:writeDebugAarMetadata (Thread[Execution worker Thread 9,5,main]) started.
+:react-native-community_slider:writeDebugAarMetadata (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :react-native-community_slider:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-community_slider:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-community_slider:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-community_slider) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-config:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-config:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-config:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-config:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-config:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-config:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-config:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-config:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-config:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-config) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-device-info:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-device-info:preDebugBuild (Thread[Execution worker,5,main]) started.
+
+> Task :react-native-device-info:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-device-info:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-device-info:writeDebugAarMetadata (Thread[Execution worker,5,main]) started.
+:react-native-device-info:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-device-info:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-device-info:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-device-info:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-device-info) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :react-native-documents_picker:preDebugBuild (Thread[Execution worker,5,main]) started.
+:react-native-documents_picker:preDebugBuild (Thread[Execution worker,5,main]) started.
+
+> Task :react-native-documents_picker:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-documents_picker:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-documents_picker:writeDebugAarMetadata (Thread[Execution worker,5,main]) started.
+:react-native-documents_picker:writeDebugAarMetadata (Thread[Execution worker,5,main]) started.
+
+> Task :react-native-documents_picker:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-documents_picker:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-documents_picker:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-documents_picker) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :react-native-firebase_app:preDebugBuild (Thread[Execution worker,5,main]) started.
+:react-native-firebase_app:preDebugBuild (Thread[Execution worker,5,main]) started.
+
+> Task :react-native-firebase_app:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-firebase_app:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-firebase_app:writeDebugAarMetadata (Thread[Execution worker,5,main]) started.
+:react-native-firebase_app:writeDebugAarMetadata (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-firebase_app:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-firebase_app:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-firebase_app:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-firebase_app) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :react-native-firebase_app-check:preDebugBuild (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-firebase_app-check:preDebugBuild (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-firebase_app-check:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-firebase_app-check:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-firebase_app-check:writeDebugAarMetadata (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-firebase_app-check:writeDebugAarMetadata (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-firebase_app-check:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-firebase_app-check:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-firebase_app-check:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-firebase_app-check) (Thread[Execution worker Thread 11,5,main]) started.
+Resolve mutations for :react-native-gesture-handler:preDebugBuild (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-gesture-handler:preDebugBuild (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-gesture-handler:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-gesture-handler:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-gesture-handler:writeDebugAarMetadata (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-gesture-handler:writeDebugAarMetadata (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-gesture-handler:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-gesture-handler:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-gesture-handler:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-gesture-handler) (Thread[Execution worker Thread 11,5,main]) started.
+Resolve mutations for :react-native-get-random-values:preDebugBuild (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-get-random-values:preDebugBuild (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-get-random-values:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-get-random-values:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-get-random-values:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-get-random-values:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-get-random-values:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-get-random-values:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-get-random-values:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-get-random-values) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-google-signin_google-signin:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-google-signin_google-signin:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-google-signin_google-signin:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-google-signin_google-signin:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-google-signin_google-signin:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-google-signin_google-signin:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-google-signin_google-signin:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-google-signin_google-signin:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-google-signin_google-signin:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-google-signin_google-signin) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-haptic-feedback:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-haptic-feedback:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-haptic-feedback:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-haptic-feedback:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-haptic-feedback:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-haptic-feedback:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-haptic-feedback:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-haptic-feedback:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-haptic-feedback:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-haptic-feedback) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-image-picker:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-image-picker:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-image-picker:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-image-picker:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-image-picker:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-image-picker:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-image-picker:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-image-picker:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-image-picker:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-image-picker) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-keyboard-controller:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-keyboard-controller:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-keyboard-controller:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-keyboard-controller:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-keyboard-controller:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-keyboard-controller:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-keyboard-controller:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-keyboard-controller:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-keyboard-controller:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-keyboard-controller) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-keychain:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-keychain:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-keychain:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-keychain:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-keychain:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-keychain:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-keychain:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-keychain:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-keychain:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-keychain) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-linear-gradient:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-linear-gradient:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-linear-gradient:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-linear-gradient:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-linear-gradient:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-linear-gradient:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-linear-gradient:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-linear-gradient:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-linear-gradient:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-linear-gradient) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-masked-view_masked-view:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-masked-view_masked-view:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-masked-view_masked-view:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-masked-view_masked-view:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-masked-view_masked-view:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-masked-view_masked-view:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-masked-view_masked-view:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-masked-view_masked-view:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-masked-view_masked-view:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-masked-view_masked-view) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-picker_picker:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-picker_picker:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-picker_picker:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-picker_picker:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-picker_picker:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-picker_picker:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-picker_picker:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-picker_picker:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-picker_picker:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-picker_picker) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-reanimated:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-reanimated:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-reanimated:preDebugBuild
+Skipping task ':react-native-reanimated:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-reanimated:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-reanimated:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-reanimated:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-reanimated:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-reanimated:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-reanimated) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-safe-area-context:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-safe-area-context:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-safe-area-context:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-safe-area-context:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-safe-area-context:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-safe-area-context:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-safe-area-context:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-safe-area-context:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-safe-area-context:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-safe-area-context) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-screens:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-screens:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-screens:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-screens:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-screens:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-screens:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-screens:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-screens:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-screens:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-screens) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :react-native-share:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-share:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-share:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-share:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-share:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-share:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-share:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-share:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-share:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-share) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :react-native-svg:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-svg:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-svg:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-svg:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-svg:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-svg:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-svg:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-svg:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-svg:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-svg) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :react-native-vector-icons:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vector-icons:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vector-icons:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-vector-icons:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-vector-icons:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vector-icons:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vector-icons:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-vector-icons:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-vector-icons:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-vector-icons) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :react-native-vision-camera:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vision-camera:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vision-camera:preDebugBuild UP-TO-DATE
+Skipping task ':react-native-vision-camera:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-vision-camera:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vision-camera:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vision-camera:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-vision-camera:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-vision-camera:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-vision-camera) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :react-native-worklets:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-worklets:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-worklets:preDebugBuild
+Skipping task ':react-native-worklets:preDebugBuild' as it has no actions.
+Resolve mutations for :react-native-worklets:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-worklets:writeDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-worklets:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':react-native-worklets:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':react-native-worklets:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :react-native-worklets) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:app:checkDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :app:checkDebugAarMetadata
+Caching disabled for JetifyTransform: C:\Users\rajkr\.gradle\caches\modules-2\files-2.1\com.facebook.react\react-android\0.82.1\c77b2cc77ac43c55de62b6e3532682fa0d8715c8\react-android-0.82.1-debug.aar because:
+  Build cache is disabled
+Caching disabled for ExtractAarTransform: C:\Users\rajkr\.gradle\caches\9.0.0\transforms\57fb35a02e7d12b862a40e47fe95ae89\transformed\jetified-react-android-0.82.1-debug.aar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for AarTransform: C:\Users\rajkr\.gradle\caches\9.0.0\transforms\3d903596ace528d89f3f41f9e0851630\transformed\jetified-react-android-0.82.1-debug because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:checkDebugAarMetadata' is not up-to-date because:
+  No history is available.
+
+Resolve mutations for :app:generateDebugResValues (Thread[included builds,5,main]) started.
+:app:generateDebugResValues (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:processDebugGoogleServices (Thread[Execution worker Thread 6,5,main]) started.
+:app:processDebugGoogleServices (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:processDebugGoogleServices FAILED
+Caching disabled for task ':app:processDebugGoogleServices' because:
+  Build cache is disabled
+Task ':app:processDebugGoogleServices' is not up-to-date because:
+  No history is available.
+Build 29f23583-1ae1-4f9b-b293-39286cbacccd is closed
+Build 196d9370-0848-4060-9867-11fc15f2bfc4 is closed
+
+[Incubating] Problems report is available at: file:///C:/dev/LocalAi/LocalAi/android/build/reports/problems/problems-report.html
+./gradlew : 
+At line:1 char:13
++ cd android; ./gradlew assembleDebug 
+--stacktrace --info --no-daemon > ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified 
+   : (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeComman 
+   dError
+ 
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:processDebugGoogleServices'.
+> File google-services.json is missing. 
+  The Google Services Plugin cannot 
+function without it. 
+  Searched locations: C:\dev\LocalAi\LocalA
+i\android\app\src\debug\google-services.jso
+n, C:\dev\LocalAi\LocalAi\android\app\src\d
+ebug\google-services.json, C:\dev\LocalAi\L
+ocalAi\android\app\src\google-services.json
+, C:\dev\LocalAi\LocalAi\android\app\src\de
+bug\google-services.json, C:\dev\LocalAi\Lo
+calAi\android\app\src\Debug\google-services
+.json, C:\dev\LocalAi\LocalAi\android\app\g
+oogle-services.json
+
+* Try:
+> Run with --debug option to get more log 
+output.
+> Run with --scan to generate a Build Scan 
+(Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException
+: Execution failed for task 
+':app:processDebugGoogleServices'.
+	at org.gradle.api.internal.tasks.execution
+.ExecuteActionsTaskExecuter.lambda$executeI
+fValid$1(ExecuteActionsTaskExecuter.java:13
+5)
+	at org.gradle.internal.Try$Failure.ifSucce
+ssfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution
+.ExecuteActionsTaskExecuter.executeIfValid(
+ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution
+.ExecuteActionsTaskExecuter.execute(Execute
+ActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution
+.ProblemsTaskPathTrackingTaskExecuter.execu
+te(ProblemsTaskPathTrackingTaskExecuter.jav
+a:41)
+	at org.gradle.api.internal.tasks.execution
+.FinalizePropertiesTaskExecuter.execute(Fin
+alizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution
+.ResolveTaskExecutionModeExecuter.execute(R
+esolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution
+.SkipTaskWithNoActionsExecuter.execute(Skip
+TaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution
+.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfT
+askExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution
+.CatchExceptionTaskExecuter.execute(CatchEx
+ceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter$1.executeTask(Even
+tFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter$1.call(EventFiring
+TaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter$1.call(EventFiring
+TaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$CallableBuildOperationW
+orker.execute(DefaultBuildOperationRunner.j
+ava:209)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$CallableBuildOperationW
+orker.execute(DefaultBuildOperationRunner.j
+ava:204)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:66)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:166)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.call(DefaultBuildOperat
+ionRunner.java:53)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter.execute(EventFirin
+gTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNode
+Executor.execute(LocalTaskNodeExecutor.java
+:45)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$InvokeNodeExecutorsAction
+.execute(DefaultTaskExecutionGraph.java:347
+)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$InvokeNodeExecutorsAction
+.execute(DefaultTaskExecutionGraph.java:334
+)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$BuildOperationAwareExecut
+ionAction.lambda$execute$0(DefaultTaskExecu
+tionGraph.java:330)
+	at org.gradle.internal.operations.CurrentB
+uildOperationRef.with(CurrentBuildOperation
+Ref.java:84)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$BuildOperationAwareExecut
+ionAction.execute(DefaultTaskExecutionGraph
+.java:330)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$BuildOperationAwareExecut
+ionAction.execute(DefaultTaskExecutionGraph
+.java:319)
+	at org.gradle.execution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.execute(DefaultPlanEx
+ecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.run(DefaultPlanExecut
+or.java:376)
+	at org.gradle.internal.concurrent.Executor
+Policy$CatchAndRecordFailures.onExecute(Exe
+cutorPolicy.java:64)
+	at org.gradle.internal.concurrent.Abstract
+ManagedExecutor$1.run(AbstractManagedExecut
+or.java:47)
+Caused by: org.gradle.api.GradleException: 
+File google-services.json is missing. 
+The Google Services Plugin cannot function 
+without it. 
+Searched locations: C:\dev\LocalAi\LocalAi\
+android\app\src\debug\google-services.json,
+ C:\dev\LocalAi\LocalAi\android\app\src\deb
+ug\google-services.json, C:\dev\LocalAi\Loc
+alAi\android\app\src\google-services.json, 
+C:\dev\LocalAi\LocalAi\android\app\src\debu
+g\google-services.json, C:\dev\LocalAi\Loca
+lAi\android\app\src\Debug\google-services.j
+son, C:\dev\LocalAi\LocalAi\android\app\goo
+gle-services.json
+	at com.google.gms.googleservices.GoogleSer
+vicesTask.action(GoogleServicesTask.kt:77)
+	at org.gradle.internal.reflect.JavaMethod.
+invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfac
+tory.StandardTaskAction.doExecute(StandardT
+askAction.java:58)
+	at org.gradle.api.internal.project.taskfac
+tory.StandardTaskAction.execute(StandardTas
+kAction.java:51)
+	at org.gradle.api.internal.project.taskfac
+tory.StandardTaskAction.execute(StandardTas
+kAction.java:29)
+	at org.gradle.api.internal.tasks.execution
+.TaskExecution$3.run(TaskExecution.java:252
+)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$1.execute(DefaultBuildO
+perationRunner.java:29)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$1.execute(DefaultBuildO
+perationRunner.java:26)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:66)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:166)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.run(DefaultBuildOperati
+onRunner.java:47)
+	at org.gradle.api.internal.tasks.execution
+.TaskExecution.executeAction(TaskExecution.
+java:237)
+	at org.gradle.api.internal.tasks.execution
+.TaskExecution.executeActions(TaskExecution
+.java:220)
+	at org.gradle.api.internal.tasks.execution
+.TaskExecution.executeWithPreviousOutputFil
+es(TaskExecution.java:203)
+	at org.gradle.api.internal.tasks.execution
+.TaskExecution.execute(TaskExecution.java:1
+70)
+	at org.gradle.internal.execution.steps.Exe
+cuteStep.executeInternal(ExecuteStep.java:1
+05)
+	at org.gradle.internal.execution.steps.Exe
+cuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.Exe
+cuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.Exe
+cuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$CallableBuildOperationW
+orker.execute(DefaultBuildOperationRunner.j
+ava:209)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$CallableBuildOperationW
+orker.execute(DefaultBuildOperationRunner.j
+ava:204)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:66)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:166)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.call(DefaultBuildOperat
+ionRunner.java:53)
+	at org.gradle.internal.execution.steps.Exe
+cuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.Exe
+cuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.Can
+celExecutionStep.execute(CancelExecutionSte
+p.java:42)
+	at org.gradle.internal.execution.steps.Tim
+eoutStep.executeWithoutTimeout(TimeoutStep.
+java:75)
+	at org.gradle.internal.execution.steps.Tim
+eoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.Pre
+CreateOutputParentsStep.execute(PreCreateOu
+tputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.Pre
+CreateOutputParentsStep.execute(PreCreateOu
+tputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.Rem
+ovePreviousOutputsStep.execute(RemovePrevio
+usOutputsStep.java:68)
+	at org.gradle.internal.execution.steps.Rem
+ovePreviousOutputsStep.execute(RemovePrevio
+usOutputsStep.java:38)
+	at org.gradle.internal.execution.steps.Bro
+adcastChangingOutputsStep.execute(Broadcast
+ChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.Bro
+adcastChangingOutputsStep.execute(Broadcast
+ChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.Cap
+tureOutputsAfterExecutionStep.execute(Captu
+reOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.Cap
+tureOutputsAfterExecutionStep.execute(Captu
+reOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.Res
+olveInputChangesStep.execute(ResolveInputCh
+angesStep.java:39)
+	at org.gradle.internal.execution.steps.Res
+olveInputChangesStep.execute(ResolveInputCh
+angesStep.java:28)
+	at org.gradle.internal.execution.steps.Bui
+ldCacheStep.executeWithoutCache(BuildCacheS
+tep.java:189)
+	at org.gradle.internal.execution.steps.Bui
+ldCacheStep.lambda$execute$1(BuildCacheStep
+.java:75)
+	at org.gradle.internal.Either$Right.fold(E
+ither.java:176)
+	at org.gradle.internal.execution.caching.C
+achingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.Bui
+ldCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.Bui
+ldCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.Sto
+reExecutionStateStep.execute(StoreExecution
+StateStep.java:46)
+	at org.gradle.internal.execution.steps.Sto
+reExecutionStateStep.execute(StoreExecution
+StateStep.java:35)
+	at org.gradle.internal.execution.steps.Ski
+pUpToDateStep.executeBecause(SkipUpToDateSt
+ep.java:75)
+	at org.gradle.internal.execution.steps.Ski
+pUpToDateStep.lambda$execute$2(SkipUpToDate
+Step.java:53)
+	at org.gradle.internal.execution.steps.Ski
+pUpToDateStep.execute(SkipUpToDateStep.java
+:53)
+	at org.gradle.internal.execution.steps.Ski
+pUpToDateStep.execute(SkipUpToDateStep.java
+:35)
+	at org.gradle.internal.execution.steps.leg
+acy.MarkSnapshottingInputsFinishedStep.exec
+ute(MarkSnapshottingInputsFinishedStep.java
+:37)
+	at org.gradle.internal.execution.steps.leg
+acy.MarkSnapshottingInputsFinishedStep.exec
+ute(MarkSnapshottingInputsFinishedStep.java
+:27)
+	at org.gradle.internal.execution.steps.Res
+olveIncrementalCachingStateStep.executeDele
+gate(ResolveIncrementalCachingStateStep.jav
+a:49)
+	at org.gradle.internal.execution.steps.Res
+olveIncrementalCachingStateStep.executeDele
+gate(ResolveIncrementalCachingStateStep.jav
+a:27)
+	at org.gradle.internal.execution.steps.Abs
+tractResolveCachingStateStep.execute(Abstra
+ctResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.Abs
+tractResolveCachingStateStep.execute(Abstra
+ctResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.Res
+olveChangesStep.execute(ResolveChangesStep.
+java:64)
+	at org.gradle.internal.execution.steps.Res
+olveChangesStep.execute(ResolveChangesStep.
+java:35)
+	at org.gradle.internal.execution.steps.Val
+idateStep.execute(ValidateStep.java:62)
+	at org.gradle.internal.execution.steps.Val
+idateStep.execute(ValidateStep.java:40)
+	at org.gradle.internal.execution.steps.Abs
+tractCaptureStateBeforeExecutionStep.execut
+e(AbstractCaptureStateBeforeExecutionStep.j
+ava:76)
+	at org.gradle.internal.execution.steps.Abs
+tractCaptureStateBeforeExecutionStep.execut
+e(AbstractCaptureStateBeforeExecutionStep.j
+ava:45)
+	at org.gradle.internal.execution.steps.Abs
+tractSkipEmptyWorkStep.executeWithNonEmptyS
+ources(AbstractSkipEmptyWorkStep.java:136)
+	at org.gradle.internal.execution.steps.Abs
+tractSkipEmptyWorkStep.execute(AbstractSkip
+EmptyWorkStep.java:61)
+	at org.gradle.internal.execution.steps.Abs
+tractSkipEmptyWorkStep.execute(AbstractSkip
+EmptyWorkStep.java:38)
+	at org.gradle.internal.execution.steps.leg
+acy.MarkSnapshottingInputsStartedStep.execu
+te(MarkSnapshottingInputsStartedStep.java:3
+8)
+	at org.gradle.internal.execution.steps.Loa
+dPreviousExecutionStateStep.execute(LoadPre
+viousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.Loa
+dPreviousExecutionStateStep.execute(LoadPre
+viousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.Han
+dleStaleOutputsStep.execute(HandleStaleOutp
+utsStep.java:75)
+	at org.gradle.internal.execution.steps.Han
+dleStaleOutputsStep.execute(HandleStaleOutp
+utsStep.java:41)
+	at org.gradle.internal.execution.steps.Ass
+ignMutableWorkspaceStep.lambda$execute$0(As
+signMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution
+.TaskExecution$4.withWorkspace(TaskExecutio
+n.java:297)
+	at org.gradle.internal.execution.steps.Ass
+ignMutableWorkspaceStep.execute(AssignMutab
+leWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.Ass
+ignMutableWorkspaceStep.execute(AssignMutab
+leWorkspaceStep.java:22)
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+97 actionable tasks: 5 executed, 92 up-to-date
+	at org.gradle.internal.execution.steps.Cho
+osePipelineStep.execute(ChoosePipelineStep.
+java:40)
+	at org.gradle.internal.execution.steps.Cho
+osePipelineStep.execute(ChoosePipelineStep.
+java:23)
+	at org.gradle.internal.execution.steps.Exe
+cuteWorkBuildOperationFiringStep.lambda$exe
+cute$2(ExecuteWorkBuildOperationFiringStep.
+java:67)
+	at org.gradle.internal.execution.steps.Exe
+cuteWorkBuildOperationFiringStep.execute(Ex
+ecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.Exe
+cuteWorkBuildOperationFiringStep.execute(Ex
+ecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.Ide
+ntityCacheStep.execute(IdentityCacheStep.ja
+va:46)
+	at org.gradle.internal.execution.steps.Ide
+ntityCacheStep.execute(IdentityCacheStep.ja
+va:34)
+	at org.gradle.internal.execution.steps.Ide
+ntifyStep.execute(IdentifyStep.java:47)
+	at org.gradle.internal.execution.steps.Ide
+ntifyStep.execute(IdentifyStep.java:34)
+	at org.gradle.internal.execution.impl.Defa
+ultExecutionEngine$1.execute(DefaultExecuti
+onEngine.java:64)
+	at org.gradle.api.internal.tasks.execution
+.ExecuteActionsTaskExecuter.executeIfValid(
+ExecuteActionsTaskExecuter.java:132)
+	... 29 more
+
+
+BUILD FAILED in 43s
+Watched directory hierarchies: [C:\dev\LocalAi\LocalAi\node_modules\@react-native\gradle-plugin, C:\dev\LocalAi\LocalAi\android]

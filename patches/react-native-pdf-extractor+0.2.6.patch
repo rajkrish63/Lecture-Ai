@@ -1,0 +1,187 @@
+diff --git a/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/PdfExtractorModule.kt b/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/PdfExtractorModule.kt
+index 039a2cf..fa38428 100644
+--- a/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/PdfExtractorModule.kt
++++ b/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/PdfExtractorModule.kt
+@@ -2,14 +2,14 @@ package com.reactnative.pdf.extractor
+ 
+ import android.content.ContentResolver
+ import android.net.Uri
+-import androidx.core.content.FileProvider
+-
+ import com.facebook.react.bridge.*
+ import com.reactnative.pdf.extractor.core.PdfHandler
+ import com.tom_roush.pdfbox.android.PDFBoxResourceLoader
+ 
+-class PdfExtractorModule(reactContext: ReactApplicationContext) : ReactContextBaseJavaModule(reactContext) {
+-  var path: Uri? = null
++class PdfExtractorModule(reactContext: ReactApplicationContext) :
++  ReactContextBaseJavaModule(reactContext) {
++
++  private var path: Uri? = null
+ 
+   init {
+     PDFBoxResourceLoader.init(reactContext)
+@@ -19,21 +19,21 @@ class PdfExtractorModule(reactContext: ReactApplicationContext) : ReactContextBa
+     return "PdfExtractor"
+   }
+ 
+-  fun getCurrentUri(): Uri? {
+-    try {
+-      return if (path !== null) path else currentActivity?.intent?.data
++  private fun getCurrentUri(): Uri? {
++    return try {
++      path ?: reactApplicationContext.currentActivity?.intent?.data
+     } catch (e: Exception) {
+       e.printStackTrace()
+-      return null
++      null
+     }
+   }
+ 
+   private fun getCurrentResolver(): ContentResolver? {
+-    try {
+-      return currentActivity?.contentResolver
++    return try {
++      reactApplicationContext.contentResolver
+     } catch (e: Exception) {
+       e.printStackTrace()
+-      return null
++      null
+     }
+   }
+ 
+@@ -41,12 +41,11 @@ class PdfExtractorModule(reactContext: ReactApplicationContext) : ReactContextBa
+   fun getUri(promise: Promise) {
+     try {
+       val uri = getCurrentUri()
+-      val path = if(uri !== null) uri.toString() else null
+-
+-      return promise.resolve(path)
+-    } catch (e:Exception) {
++      val currentPath = uri?.toString()
++      promise.resolve(currentPath)
++    } catch (e: Exception) {
+       e.printStackTrace()
+-      return promise.resolve(null)
++      promise.resolve(null)
+     }
+   }
+ 
+@@ -54,27 +53,28 @@ class PdfExtractorModule(reactContext: ReactApplicationContext) : ReactContextBa
+   fun setUri(uri: String, promise: Promise) {
+     try {
+       path = Uri.parse(uri)
+-      return promise.resolve(path.toString())
++      promise.resolve(path?.toString())
+     } catch (e: Exception) {
+       e.printStackTrace()
+-      return promise.reject(e)
++      promise.reject("SET_URI_ERROR", e)
+     }
+   }
+ 
+   @ReactMethod
+-  fun canIExtract(promise: Promise): Any {
++  fun canIExtract(promise: Promise) {
+     try {
+       val uri = getCurrentUri()
+       val resolver = getCurrentResolver()
+ 
+-      if (uri !== null && resolver !== null) {
+-        return promise.resolve(resolver.getType(uri).equals("application/pdf"))
++      if (uri != null && resolver != null) {
++        val isPdf = resolver.getType(uri) == "application/pdf"
++        promise.resolve(isPdf)
++      } else {
++        promise.resolve(false)
+       }
+-
+-      return promise.resolve(false)
+     } catch (e: Exception) {
+       e.printStackTrace()
+-      return promise.reject(e)
++      promise.reject("CAN_EXTRACT_ERROR", e)
+     }
+   }
+ 
+@@ -85,10 +85,10 @@ class PdfExtractorModule(reactContext: ReactApplicationContext) : ReactContextBa
+       val resolver = getCurrentResolver()
+ 
+       val data = PdfHandler.getText(uri, resolver, password)
+-      return promise.resolve(data)
++      promise.resolve(data)
+     } catch (e: Exception) {
+       e.printStackTrace()
+-      return promise.reject(e)
++      promise.reject("GET_TEXT_ERROR", e)
+     }
+   }
+ 
+@@ -99,10 +99,10 @@ class PdfExtractorModule(reactContext: ReactApplicationContext) : ReactContextBa
+       val resolver = getCurrentResolver()
+ 
+       val data = PdfHandler.isEncrypted(uri, resolver)
+-      return promise.resolve(data)
++      promise.resolve(data)
+     } catch (e: Exception) {
+       e.printStackTrace()
+-      return promise.reject(e)
++      promise.reject("IS_ENCRYPTED_ERROR", e)
+     }
+   }
+ 
+@@ -113,10 +113,10 @@ class PdfExtractorModule(reactContext: ReactApplicationContext) : ReactContextBa
+       val resolver = getCurrentResolver()
+ 
+       val data = PdfHandler.getNumberOfPages(uri, resolver, password)
+-      return promise.resolve(data)
++      promise.resolve(data)
+     } catch (e: Exception) {
+       e.printStackTrace()
+-      return promise.reject(e)
++      promise.reject("GET_PAGE_COUNT_ERROR", e)
+     }
+   }
+ }
+diff --git a/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/core/PdfHandler.kt b/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/core/PdfHandler.kt
+index 1de506e..f2ff3b7 100644
+--- a/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/core/PdfHandler.kt
++++ b/node_modules/react-native-pdf-extractor/android/src/main/kotlin/com/reactnative/pdf/extractor/core/PdfHandler.kt
+@@ -70,10 +70,33 @@ open class PdfHandler {
+ 
+       @JvmStatic
+       private fun openInputStreamFile(uri: Uri?, resolver: ContentResolver?): InputStream? {
+-        return if (uri !== null && resolver !== null) {
+-          resolver.openInputStream(uri)
+-        } else {
+-          null
++        if (uri == null) return null
++        
++        // If it's a content URI, use the resolver (e.g. content://...)
++        if (uri.scheme == "content" && resolver != null) {
++          return try {
++            resolver.openInputStream(uri)
++          } catch (e: Exception) {
++            null
++          }
++        }
++        
++        // If it has no scheme or is a file scheme (e.g. /data/user/0/... or file:///...), 
++        // open directly from filesystem. This fixes "No content provider" error for local documents.
++        val path = if (uri.scheme == "file") uri.path else uri.toString()
++        return try {
++          if (path != null) {
++            java.io.FileInputStream(java.io.File(path))
++          } else {
++            null
++          }
++        } catch (e: Exception) {
++          // Final fallback: try resolver one last time
++          try {
++            resolver?.openInputStream(uri)
++          } catch (err: Exception) {
++            null
++          }
+         }
+       }
+ 

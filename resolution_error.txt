@@ -1,0 +1,169 @@
+﻿
+* What went wrong:
+Execution failed for task 
+':app:checkDebugAarMetadata'.
+> Could not resolve all files for 
+configuration ':app:debugRuntimeClasspath'.
+   > Failed to transform 
+react-android-0.82.1-debug.aar 
+(com.facebook.react:react-android:0.82.1) 
+to match attributes 
+{artifactType=android-aar-metadata, com.and
+roid.build.api.attributes.BuildTypeAttr=deb
+ug, org.gradle.category=library, 
+org.gradle.dependency.bundling=external, 
+org.gradle.libraryelements=aar, 
+org.gradle.status=release, 
+org.gradle.usage=java-runtime}.
+      > Execution failed for 
+JetifyTransform: C:\Users\rajkr\.gradle\cac
+hes\modules-2\files-2.1\com.facebook.react\
+react-android\0.82.1\c77b2cc77ac43c55de62b6
+e3532682fa0d8715c8\react-android-0.82.1-deb
+ug.aar.
+         > Java heap space
+
+* Try:
+> Run with --debug option to get more log 
+output.
+> Run with --scan to generate a Build Scan 
+(Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException
+: Execution failed for task 
+':app:checkDebugAarMetadata'.
+	at org.gradle.api.internal.tasks.execution
+.CatchExceptionTaskExecuter.execute(CatchEx
+ceptionTaskExecuter.java:38)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter$1.executeTask(Even
+tFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter$1.call(EventFiring
+TaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter$1.call(EventFiring
+TaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$CallableBuildOperationW
+orker.execute(DefaultBuildOperationRunner.j
+ava:209)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$CallableBuildOperationW
+orker.execute(DefaultBuildOperationRunner.j
+ava:204)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:66)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner$2.execute(DefaultBuildO
+perationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:166)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.execute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.internal.operations.DefaultB
+uildOperationRunner.call(DefaultBuildOperat
+ionRunner.java:53)
+	at org.gradle.api.internal.tasks.execution
+.EventFiringTaskExecuter.execute(EventFirin
+gTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNode
+Executor.execute(LocalTaskNodeExecutor.java
+:45)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$InvokeNodeExecutorsAction
+.execute(DefaultTaskExecutionGraph.java:347
+)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$InvokeNodeExecutorsAction
+.execute(DefaultTaskExecutionGraph.java:334
+)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$BuildOperationAwareExecut
+ionAction.lambda$execute$0(DefaultTaskExecu
+tionGraph.java:330)
+	at org.gradle.internal.operations.CurrentB
+uildOperationRef.with(CurrentBuildOperation
+Ref.java:84)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$BuildOperationAwareExecut
+ionAction.execute(DefaultTaskExecutionGraph
+.java:330)
+	at org.gradle.execution.taskgraph.DefaultT
+askExecutionGraph$BuildOperationAwareExecut
+ionAction.execute(DefaultTaskExecutionGraph
+.java:319)
+	at org.gradle.execution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.execute(DefaultPlanEx
+ecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.run(DefaultPlanExecut
+or.java:376)
+	at org.gradle.internal.concurrent.Executor
+Policy$CatchAndRecordFailures.onExecute(Exe
+cutorPolicy.java:64)
+	at org.gradle.internal.concurrent.Abstract
+ManagedExecutor$1.run(AbstractManagedExecut
+or.java:47)
+Caused by: org.gradle.api.internal.artifact
+s.ivyservice.TypedResolveException: Could 
+not resolve all files for configuration 
+':app:debugRuntimeClasspath'.
+	at org.gradle.api.internal.artifacts.Resol
+veExceptionMapper.mapFailure(ResolveExcepti
+onMapper.java:73)
+	at org.gradle.api.internal.artifacts.Resol
+veExceptionMapper.mapFailures(ResolveExcept
+ionMapper.java:65)
+	at org.gradle.api.internal.artifacts.confi
+gurations.DefaultConfiguration$DefaultResol
+utionHost.consolidateFailures(DefaultConfig
+uration.java:1770)
+	at org.gradle.api.internal.artifacts.confi
+gurations.ResolutionHost.rethrowFailuresAnd
+ReportProblems(ResolutionHost.java:75)
+	at org.gradle.api.internal.artifacts.confi
+gurations.ResolutionBackedFileCollection.ma
+ybeThrowResolutionFailures(ResolutionBacked
+FileCollection.java:86)
+	at org.gradle.api.internal.artifacts.confi
+gurations.ResolutionBackedFileCollection.vi
+sitContents(ResolutionBackedFileCollection.
+java:76)
+	at org.gradle.api.internal.file.AbstractFi
+leCollection.visitStructure(AbstractFileCol
+lection.java:361)
+	at org.gradle.api.internal.file.CompositeF
+ileCollection.lambda$visitContents$0(Compos
+iteFileCollection.java:112)
+	at org.gradle.api.internal.file.collection
+s.UnpackingVisitor.add(UnpackingVisitor.jav
+a:66)
+	at org.gradle.api.internal.file.collection
+s.UnpackingVisitor.add(UnpackingVisitor.jav
+a:91)
+	at org.gradle.api.internal.file.DefaultFil
+eCollectionFactory$ResolvingFileCollection.
+visitChildren(DefaultFileCollectionFactory.
+java:311)
+	at org.gradle.api.internal.file.CompositeF
+ileCollection.visitContents(CompositeFileCo
+llection.java:112)
+	at org.gradle.api.internal.file.AbstractFi
+leCollection.visitStructure(AbstractFileCol
+lection.java:361)
+	at org.gradle.api.internal.file.CompositeF
+ileCollection.lambda$visitContents$0(Compos
+iteFileCollection.java:112)
+	at org.gradle.api.internal.tasks.PropertyF
+ileCollection.visitChildren(PropertyFileCol
+lection.java:48)
+	at org.gradle.api.internal.file.CompositeF
+ileCollection.visitContents(CompositeFileCo
+llection.java:112)
+	at org.gradle.api.internal.file.AbstractFi

@@ -1,0 +1,500 @@
+﻿Custom actions are attached to task ':app:packageDebug'.
+Caching disabled for task ':app:packageDebug' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:packageDebug' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:packageDebug'.
+
+> Task :react-native-share:syncDebugLibJars
+Caching disabled for task ':react-native-share:syncDebugLibJars' because:
+  Build cache is disabled
+Task ':react-native-share:syncDebugLibJars' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-share:bundleDebugAar (Thread[included builds,5,main]) started.
+:react-native-share:bundleDebugAar (Thread[included builds,5,main]) started.
+
+> Task :react-native-share:bundleDebugAar
+Caching disabled for task ':react-native-share:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-share:bundleDebugAar' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-share\android\build\intermediates\public_res\debug\packageDebugResources\public.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-share\android\build\intermediates\navigation_json_for_aar\debug\extractDeepLinksForAarDebug\navigation.json', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-share\android\build\intermediates\annotations_zip\debug\extractDebugAnnotations\annotations.zip', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-share\android\build\intermediates\merged_consumer_proguard_file\debug\mergeDebugConsumerProguardFiles\proguard.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-share\android\build\intermediates\lint_publish_jar\global\prepareLintJarForPublish\lint.jar', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-share\android\build\intermediates\library_art_profile\debug\prepareDebugArtProfile\baseline-prof.txt', not found
+Resolve mutations for :react-native-share:assembleDebug (Thread[included builds,5,main]) started.
+:react-native-share:assembleDebug (Thread[included builds,5,main]) started.
+
+> Task :react-native-share:assembleDebug
+Skipping task ':react-native-share:assembleDebug' as it has no actions.
+Resolve mutations for :app:createDebugApkListingFileRedirect (Thread[Execution worker Thread 6,5,main]) started.
+:app:createDebugApkListingFileRedirect (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:createDebugApkListingFileRedirect
+Deleting stale output file: C:\dev\LocalAi\LocalAi\android\app\build\intermediates\apk_ide_redirect_file\debug\createDebugApkListingFileRedirect\redirect.txt
+Caching disabled for task ':app:createDebugApkListingFileRedirect' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:createDebugApkListingFileRedirect' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:assembleDebug (Thread[Execution worker Thread 6,5,main]) started.
+:app:assembleDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:assembleDebug
+Skipping task ':app:assembleDebug' as it has no actions.
+Resolve mutations for :react-native-svg:extractDeepLinksForAarDebug (Thread[Execution worker Thread 6,5,main]) started.
+:react-native-svg:extractDeepLinksForAarDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :react-native-svg:extractDeepLinksForAarDebug
+Caching disabled for task ':react-native-svg:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Task ':react-native-svg:extractDeepLinksForAarDebug' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-svg:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+:react-native-svg:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :react-native-svg:mergeDebugGeneratedProguardFiles
+Caching disabled for task ':react-native-svg:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-svg:mergeDebugGeneratedProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-svg:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+:react-native-svg:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :react-native-svg:mergeDebugConsumerProguardFiles
+Caching disabled for task ':react-native-svg:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-svg:mergeDebugConsumerProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-svg:prepareDebugArtProfile (Thread[Execution worker Thread 6,5,main]) started.
+:react-native-svg:prepareDebugArtProfile (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :react-native-svg:prepareDebugArtProfile
+Caching disabled for task ':react-native-svg:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-svg:prepareDebugArtProfile' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-svg:prepareLintJarForPublish (Thread[Execution worker Thread 6,5,main]) started.
+:react-native-svg:prepareLintJarForPublish (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :react-native-svg:mergeDebugJavaResource (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-svg:mergeDebugJavaResource (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-svg:prepareLintJarForPublish
+Caching disabled for task ':react-native-svg:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-svg:prepareLintJarForPublish' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vector-icons:stripDebugDebugSymbols (Thread[Execution worker Thread 6,5,main]) started.
+:react-native-vector-icons:stripDebugDebugSymbols (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :react-native-vector-icons:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':react-native-vector-icons:stripDebugDebugSymbols' as it has no source files and no previous output files.
+Resolve mutations for :react-native-vector-icons:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 6,5,main]) started.
+:react-native-vector-icons:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :react-native-vector-icons:extractDebugAnnotations (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-vector-icons:extractDebugAnnotations (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-vector-icons:copyDebugJniLibsProjectAndLocalJars
+Deleting stale output file: C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\library_and_local_jars_jni\debug\copyDebugJniLibsProjectAndLocalJars\jni
+Caching disabled for task ':react-native-vector-icons:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vector-icons:copyDebugJniLibsProjectAndLocalJars' is not up-to-date because:
+  No history is available.
+
+> Task :react-native-svg:mergeDebugJavaResource
+Caching disabled for task ':react-native-svg:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-svg:mergeDebugJavaResource' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':react-native-svg:mergeDebugJavaResource'.
+
+> Task :react-native-vector-icons:extractDebugAnnotations
+Deleting stale output file: C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\annotations_typedef_file\debug\extractDebugAnnotations\typedefs.txt
+Caching disabled for task ':react-native-vector-icons:extractDebugAnnotations' because:
+  Build cache is disabled
+Task ':react-native-vector-icons:extractDebugAnnotations' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\src\debug\java', not found
+Resolve mutations for :react-native-svg:syncDebugLibJars (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-svg:syncDebugLibJars (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :react-native-reanimated:copyDebugJniLibsProjectAndLocalJars
+Caching disabled for task ':react-native-reanimated:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-reanimated:copyDebugJniLibsProjectAndLocalJars' is not up-to-date because:
+  No history is available.
+
+> Task :react-native-svg:syncDebugLibJars
+Caching disabled for task ':react-native-svg:syncDebugLibJars' because:
+  Build cache is disabled
+Task ':react-native-svg:syncDebugLibJars' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-reanimated:bundleDebugAar (Thread[Execution worker Thread 4,5,main]) started.
+:react-native-reanimated:bundleDebugAar (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :react-native-reanimated:bundleDebugAar
+Caching disabled for task ':react-native-reanimated:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-reanimated:bundleDebugAar' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-reanimated\android\build\intermediates\public_res\debug\packageDebugResources\public.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-reanimated\android\build\intermediates\navigation_json_for_aar\debug\extractDeepLinksForAarDebug\navigation.json', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-reanimated\android\build\intermediates\annotations_zip\debug\extractDebugAnnotations\annotations.zip', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-reanimated\android\build\intermediates\lint_publish_jar\global\prepareLintJarForPublish\lint.jar', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-reanimated\android\build\intermediates\library_art_profile\debug\prepareDebugArtProfile\baseline-prof.txt', not found
+Resolve mutations for :react-native-reanimated:assembleDebug (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-reanimated:assembleDebug (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :react-native-reanimated:assembleDebug
+Skipping task ':react-native-reanimated:assembleDebug' as it has no actions.
+Resolve mutations for :react-native-svg:bundleDebugAar (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-svg:bundleDebugAar (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :react-native-svg:bundleDebugAar
+Caching disabled for task ':react-native-svg:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-svg:bundleDebugAar' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-svg\android\build\intermediates\public_res\debug\packageDebugResources\public.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-svg\android\build\intermediates\navigation_json_for_aar\debug\extractDeepLinksForAarDebug\navigation.json', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-svg\android\build\intermediates\annotations_zip\debug\extractDebugAnnotations\annotations.zip', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-svg\android\build\intermediates\lint_publish_jar\global\prepareLintJarForPublish\lint.jar', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-svg\android\build\intermediates\library_art_profile\debug\prepareDebugArtProfile\baseline-prof.txt', not found
+Resolve mutations for :react-native-svg:assembleDebug (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-svg:assembleDebug (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :react-native-svg:assembleDebug
+Skipping task ':react-native-svg:assembleDebug' as it has no actions.
+Resolve mutations for :react-native-vector-icons:extractDeepLinksForAarDebug (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-vector-icons:extractDeepLinksForAarDebug (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :react-native-vector-icons:extractDeepLinksForAarDebug
+Caching disabled for task ':react-native-vector-icons:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Task ':react-native-vector-icons:extractDeepLinksForAarDebug' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vector-icons:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-vector-icons:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :react-native-vector-icons:mergeDebugGeneratedProguardFiles
+Caching disabled for task ':react-native-vector-icons:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-vector-icons:mergeDebugGeneratedProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vector-icons:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-vector-icons:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :react-native-vector-icons:mergeDebugConsumerProguardFiles
+Caching disabled for task ':react-native-vector-icons:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-vector-icons:mergeDebugConsumerProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vector-icons:prepareDebugArtProfile (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-vector-icons:prepareDebugArtProfile (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :react-native-vector-icons:prepareDebugArtProfile
+Caching disabled for task ':react-native-vector-icons:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vector-icons:prepareDebugArtProfile' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vector-icons:prepareLintJarForPublish (Thread[Execution worker Thread 9,5,main]) started.
+:react-native-vector-icons:prepareLintJarForPublish (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :react-native-vector-icons:mergeDebugJavaResource (Thread[Execution worker Thread 9,5,main]) started.
+:react-native-vector-icons:mergeDebugJavaResource (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :react-native-vector-icons:prepareLintJarForPublish
+Caching disabled for task ':react-native-vector-icons:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vector-icons:prepareLintJarForPublish' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vision-camera:stripDebugDebugSymbols (Thread[Execution worker Thread 8,5,main]) started.
+:react-native-vision-camera:stripDebugDebugSymbols (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :react-native-vision-camera:extractDebugAnnotations (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-vision-camera:extractDebugAnnotations (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-vector-icons:mergeDebugJavaResource
+Deleting stale output file: C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\merged_java_res\debug\mergeDebugJavaResource\feature-react-native-vector-icons.jar
+Deleting stale output file: C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\incremental\debug-mergeJavaRes\zip-cache
+Caching disabled for task ':react-native-vector-icons:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vector-icons:mergeDebugJavaResource' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':react-native-vector-icons:mergeDebugJavaResource'.
+
+> Task :react-native-vision-camera:extractDebugAnnotations
+Caching disabled for task ':react-native-vision-camera:extractDebugAnnotations' because:
+  Build cache is disabled
+Task ':react-native-vision-camera:extractDebugAnnotations' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vision-camera\android\src\debug\java', not found
+Resolve mutations for :react-native-vector-icons:syncDebugLibJars (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-vector-icons:syncDebugLibJars (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-vector-icons:syncDebugLibJars
+Deleting stale output file: C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\aar_libs_directory\debug\syncDebugLibJars\libs
+Deleting stale output file: C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\aar_main_jar\debug\syncDebugLibJars\classes.jar
+Caching disabled for task ':react-native-vector-icons:syncDebugLibJars' because:
+  Build cache is disabled
+Task ':react-native-vector-icons:syncDebugLibJars' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vector-icons:bundleDebugAar (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-vector-icons:bundleDebugAar (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-vision-camera:stripDebugDebugSymbols
+Caching disabled for task ':react-native-vision-camera:stripDebugDebugSymbols' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vision-camera:stripDebugDebugSymbols' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':react-native-vision-camera:stripDebugDebugSymbols'.
+
+> Task :react-native-vector-icons:bundleDebugAar
+Deleting stale output file: C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\outputs\aar\react-native-vector-icons-debug.aar
+Caching disabled for task ':react-native-vector-icons:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vector-icons:bundleDebugAar' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\public_res\debug\packageDebugResources\public.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\navigation_json_for_aar\debug\extractDeepLinksForAarDebug\navigation.json', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\annotations_zip\debug\extractDebugAnnotations\annotations.zip', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\merged_consumer_proguard_file\debug\mergeDebugConsumerProguardFiles\proguard.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\lint_publish_jar\global\prepareLintJarForPublish\lint.jar', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vector-icons\android\build\intermediates\library_art_profile\debug\prepareDebugArtProfile\baseline-prof.txt', not found
+Resolve mutations for :react-native-vector-icons:assembleDebug (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-vector-icons:assembleDebug (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :react-native-vector-icons:assembleDebug
+Skipping task ':react-native-vector-icons:assembleDebug' as it has no actions.
+Resolve mutations for :react-native-vision-camera:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 11,5,main]) started.
+:react-native-vision-camera:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 11,5,main]) started.
+Resolve mutations for :react-native-vision-camera:extractDeepLinksForAarDebug (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vision-camera:extractDeepLinksForAarDebug (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vision-camera:extractDeepLinksForAarDebug
+Caching disabled for task ':react-native-vision-camera:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Task ':react-native-vision-camera:extractDeepLinksForAarDebug' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vision-camera:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vision-camera:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vision-camera:mergeDebugGeneratedProguardFiles
+Caching disabled for task ':react-native-vision-camera:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-vision-camera:mergeDebugGeneratedProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vision-camera:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vision-camera:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vision-camera:mergeDebugConsumerProguardFiles
+Caching disabled for task ':react-native-vision-camera:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-vision-camera:mergeDebugConsumerProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vision-camera:prepareDebugArtProfile (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vision-camera:prepareDebugArtProfile (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-vision-camera:prepareDebugArtProfile
+Caching disabled for task ':react-native-vision-camera:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vision-camera:prepareDebugArtProfile' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vision-camera:prepareLintJarForPublish (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-vision-camera:prepareLintJarForPublish (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :react-native-vision-camera:mergeDebugJavaResource (Thread[Execution worker Thread 9,5,main]) started.
+:react-native-vision-camera:mergeDebugJavaResource (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :react-native-vision-camera:prepareLintJarForPublish
+Caching disabled for task ':react-native-vision-camera:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vision-camera:prepareLintJarForPublish' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-worklets:stripDebugDebugSymbols (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-worklets:stripDebugDebugSymbols (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :react-native-worklets:extractDebugAnnotations (Thread[included builds,5,main]) started.
+:react-native-worklets:extractDebugAnnotations (Thread[included builds,5,main]) started.
+
+> Task :react-native-vision-camera:mergeDebugJavaResource
+Caching disabled for task ':react-native-vision-camera:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vision-camera:mergeDebugJavaResource' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':react-native-vision-camera:mergeDebugJavaResource'.
+
+> Task :react-native-vision-camera:copyDebugJniLibsProjectAndLocalJars
+Caching disabled for task ':react-native-vision-camera:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vision-camera:copyDebugJniLibsProjectAndLocalJars' is not up-to-date because:
+  No history is available.
+
+> Task :react-native-worklets:extractDebugAnnotations
+Caching disabled for task ':react-native-worklets:extractDebugAnnotations' because:
+  Build cache is disabled
+Task ':react-native-worklets:extractDebugAnnotations' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-worklets\android\src\debug\java', not found
+Resolve mutations for :react-native-vision-camera:syncDebugLibJars (Thread[included builds,5,main]) started.
+:react-native-vision-camera:syncDebugLibJars (Thread[included builds,5,main]) started.
+
+> Task :react-native-worklets:stripDebugDebugSymbols
+Caching disabled for task ':react-native-worklets:stripDebugDebugSymbols' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-worklets:stripDebugDebugSymbols' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':react-native-worklets:stripDebugDebugSymbols'.
+
+> Task :react-native-vision-camera:syncDebugLibJars
+Caching disabled for task ':react-native-vision-camera:syncDebugLibJars' because:
+  Build cache is disabled
+Task ':react-native-vision-camera:syncDebugLibJars' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-vision-camera:bundleDebugAar (Thread[included builds,5,main]) started.
+:react-native-vision-camera:bundleDebugAar (Thread[included builds,5,main]) started.
+
+> Task :react-native-vision-camera:bundleDebugAar
+Caching disabled for task ':react-native-vision-camera:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-vision-camera:bundleDebugAar' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vision-camera\android\build\intermediates\public_res\debug\packageDebugResources\public.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vision-camera\android\build\intermediates\navigation_json_for_aar\debug\extractDeepLinksForAarDebug\navigation.json', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vision-camera\android\build\intermediates\annotations_zip\debug\extractDebugAnnotations\annotations.zip', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vision-camera\android\build\intermediates\merged_consumer_proguard_file\debug\mergeDebugConsumerProguardFiles\proguard.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vision-camera\android\build\intermediates\lint_publish_jar\global\prepareLintJarForPublish\lint.jar', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-vision-camera\android\build\intermediates\library_art_profile\debug\prepareDebugArtProfile\baseline-prof.txt', not found
+Resolve mutations for :react-native-vision-camera:assembleDebug (Thread[included builds,5,main]) started.
+:react-native-vision-camera:assembleDebug (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :react-native-vision-camera:assembleDebug
+Skipping task ':react-native-vision-camera:assembleDebug' as it has no actions.
+Resolve mutations for :react-native-worklets:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 5,5,main]) started.
+:react-native-worklets:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :react-native-worklets:extractDeepLinksForAarDebug (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:extractDeepLinksForAarDebug (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:extractDeepLinksForAarDebug
+Caching disabled for task ':react-native-worklets:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Task ':react-native-worklets:extractDeepLinksForAarDebug' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-worklets:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:mergeDebugGeneratedProguardFiles
+Caching disabled for task ':react-native-worklets:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-worklets:mergeDebugGeneratedProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-worklets:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:mergeDebugConsumerProguardFiles
+Caching disabled for task ':react-native-worklets:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Task ':react-native-worklets:mergeDebugConsumerProguardFiles' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-worklets:prepareDebugArtProfile (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:prepareDebugArtProfile (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:prepareDebugArtProfile
+Caching disabled for task ':react-native-worklets:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-worklets:prepareDebugArtProfile' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-worklets:prepareLintJarForPublish (Thread[Execution worker Thread 3,5,main]) started.
+:react-native-worklets:prepareLintJarForPublish (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :react-native-worklets:mergeDebugJavaResource (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-worklets:mergeDebugJavaResource (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :react-native-worklets:prepareLintJarForPublish
+Caching disabled for task ':react-native-worklets:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-worklets:prepareLintJarForPublish' is not up-to-date because:
+  No history is available.
+
+> Task :react-native-worklets:mergeDebugJavaResource
+Caching disabled for task ':react-native-worklets:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-worklets:mergeDebugJavaResource' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':react-native-worklets:mergeDebugJavaResource'.
+Resolve mutations for :react-native-worklets:syncDebugLibJars (Thread[Execution worker Thread 2,5,main]) started.
+:react-native-worklets:syncDebugLibJars (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :react-native-worklets:syncDebugLibJars
+Caching disabled for task ':react-native-worklets:syncDebugLibJars' because:
+  Build cache is disabled
+Task ':react-native-worklets:syncDebugLibJars' is not up-to-date because:
+  No history is available.
+
+> Task :react-native-worklets:copyDebugJniLibsProjectAndLocalJars
+Caching disabled for task ':react-native-worklets:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-worklets:copyDebugJniLibsProjectAndLocalJars' is not up-to-date because:
+  No history is available.
+Resolve mutations for :react-native-worklets:bundleDebugAar (Thread[Execution worker Thread 5,5,main]) started.
+:react-native-worklets:bundleDebugAar (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :react-native-worklets:bundleDebugAar
+Caching disabled for task ':react-native-worklets:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':react-native-worklets:bundleDebugAar' is not up-to-date because:
+  No history is available.
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-worklets\android\build\intermediates\public_res\debug\packageDebugResources\public.txt', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-worklets\android\build\intermediates\navigation_json_for_aar\debug\extractDeepLinksForAarDebug\navigation.json', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-worklets\android\build\intermediates\annotations_zip\debug\extractDebugAnnotations\annotations.zip', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-worklets\android\build\intermediates\lint_publish_jar\global\prepareLintJarForPublish\lint.jar', not found
+file or directory 'C:\dev\LocalAi\LocalAi\node_modules\react-native-worklets\android\build\intermediates\library_art_profile\debug\prepareDebugArtProfile\baseline-prof.txt', not found
+Resolve mutations for :react-native-worklets:assembleDebug (Thread[Execution worker Thread 5,5,main]) started.
+:react-native-worklets:assembleDebug (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :react-native-worklets:assembleDebug
+Skipping task ':react-native-worklets:assembleDebug' as it has no actions.
+Build 81ba51c7-2510-40af-b6b5-bea8d0946e3f is closed
+Build a5ac30d3-0e8e-4a63-8cd6-e5543b2126e3 is closed
+
+[Incubating] Problems report is available at: file:///C:/dev/LocalAi/LocalAi/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 22m 15s
+1036 actionable tasks: 943 executed, 93 up-to-date
+Watched directory hierarchies: [C:\dev\LocalAi\LocalAi\node_modules\@react-native\gradle-plugin, C:\dev\LocalAi\LocalAi\android]
