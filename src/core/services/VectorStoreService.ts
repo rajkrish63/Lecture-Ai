@@ -186,6 +186,20 @@ export class VectorStoreService {
   }
 
   /**
+   * Removes the chunks and embeddings of a single document.
+   */
+  async removeDocument(docId: string): Promise<void> {
+    const data = await this.loadStore();
+    const removed = new Set(
+      data.chunks.filter(c => c.docId === docId).map(c => c.id),
+    );
+    await this.saveStore({
+      chunks: data.chunks.filter(c => !removed.has(c.id)),
+      embeddings: data.embeddings.filter(e => !removed.has(e.sourceId)),
+    });
+  }
+
+  /**
    * Sets store index state back to absolute clear defaults securely.
    */
   async clearStore(): Promise<void> {

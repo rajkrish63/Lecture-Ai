@@ -55,7 +55,7 @@ export class ContextCompressionService {
         
         scoredCandidates.sort((a, b) => b.overlap - a.overlap);
         candidateSentences = scoredCandidates.slice(0, maxEmbeddingCandidates);
-        console.log(`ContextCompression: Stage 1 Keyword Filter reduced \${sentenceList.length} -> \${candidateSentences.length}`);
+        console.log(`ContextCompression: Stage 1 Keyword Filter reduced ${sentenceList.length} -> ${candidateSentences.length}`);
      }
 
      // --- Stage 2: Embedding Similarity ---

@@ -420,7 +420,12 @@ export const ChatInput = observer(
               {!documentChatStore.isIndexing && (
                 <TouchableOpacity
                   style={styles.removeAttachmentButton}
-                  onPress={() => documentChatStore.clearAllDocuments()}>
+                  accessibilityLabel="Remove document"
+                  onPress={() =>
+                    documentChatStore.removeDocument(
+                      documentChatStore.activeDocumentId,
+                    )
+                  }>
                   <Icon name="close-circle" size={20} color="#94A3B8" />
                 </TouchableOpacity>
               )}
@@ -434,7 +439,7 @@ export const ChatInput = observer(
                  Error: {documentChatStore.errorMessage}
                </Text>
                <TouchableOpacity 
-                 onPress={() => documentChatStore.clearAllDocuments()} 
+                 onPress={() => documentChatStore.clearError()}
                  style={{ marginTop: 8 }}>
                  <Text style={{ color: '#EF4444', fontSize: 12, textAlign: 'center', fontWeight: 'bold' }}>Dismiss</Text>
                </TouchableOpacity>

@@ -7,6 +7,8 @@ module.exports = function (api) {
       !isTest && ['module:react-native-dotenv', {moduleName: '@env'}],
       ['@babel/plugin-proposal-decorators', {legacy: true}],
       '@babel/plugin-transform-export-namespace-from',
+      // Jest cannot run native import() calls
+      isTest && '@babel/plugin-transform-dynamic-import',
       'react-native-worklets/plugin', // must stay last
     ].filter(Boolean),
   };

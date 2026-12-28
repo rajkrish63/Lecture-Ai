@@ -1,12 +1,14 @@
 import { PermissionsAndroid, Platform } from 'react-native';
-import AudioRecorderPlayer from 'react-native-audio-recorder-player';
 import * as FS from '@dr.pogodin/react-native-fs';
 import { VoiceSegment, RecordingStatus } from '../types/voice';
+
+/** Starts recording to `path` and resolves with a function that stops it. */
+export type StartRecorder = (path: string) => Promise<() => Promise<void>>;
 
 export class VoiceService {
   private status: RecordingStatus = 'idle';
   private segmentCallbacks: ((segment: VoiceSegment) => void)[] = [];
-  private audioRecorderPlayer = AudioRecorderPlayer;
+  private stopRecorder: (() => Promise<void>) | null = null;
   private currentPath: string | null = null;
 
   getStatus(): RecordingStatus {
@@ -16,7 +18,7 @@ export class VoiceService {
   /**
    * Starts listening for voice activity triggers flawlessly anchors.
    */
-  async startListening(): Promise<void> {
+  async startListening(startRecorder: StartRecorder): Promise<void> {
      if (this.status === 'recording') return;
 
      const hasPermission = await this.checkPermission();
@@ -31,15 +33,7 @@ export class VoiceService {
      console.log('VoiceService: Starting real recording at:', this.currentPath);
 
      try {
-         await this.audioRecorderPlayer.startRecorder(this.currentPath, {
-             AudioSamplingRate: 16000,
-             AudioChannels: 1,
-             // No need for AudioEncodingBitRate for simple ASR
-         });
-         this.audioRecorderPlayer.addRecordBackListener((e) => {
-             // We can monitor progress here if needed
-             return;
-         });
+         this.stopRecorder = await startRecorder(this.currentPath);
      } catch (e) {
          this.status = 'idle';
          console.error('VoiceService: Failed to start recording:', e);
@@ -54,13 +48,11 @@ export class VoiceService {
      if (this.status !== 'recording') return;
 
      try {
-         const result = await this.audioRecorderPlayer.stopRecorder();
-         this.audioRecorderPlayer.removeRecordBackListener();
+         await this.stopRecorder?.();
+         this.stopRecorder = null;
          this.status = 'idle';
-         
-         const path = this.currentPath || result;
-         console.log('VoiceService: Recording stopped, path:', path);
 
+         const path = this.currentPath!;
          const segment: VoiceSegment = {
             id: `voice_${Date.now()}`,
             audioPath: path,
@@ -87,18 +79,10 @@ export class VoiceService {
   private async checkPermission(): Promise<boolean> {
       if (Platform.OS === 'android') {
           try {
-              const grants = await PermissionsAndroid.requestMultiple([
-                  PermissionsAndroid.PERMISSIONS.WRITE_EXTERNAL_STORAGE,
-                  PermissionsAndroid.PERMISSIONS.READ_EXTERNAL_STORAGE,
+              const result = await PermissionsAndroid.request(
                   PermissionsAndroid.PERMISSIONS.RECORD_AUDIO,
-              ]);
-
-              if (
-                  grants['android.permission.RECORD_AUDIO'] === PermissionsAndroid.RESULTS.GRANTED
-              ) {
-                  return true;
-              }
-              return false;
+              );
+              return result === PermissionsAndroid.RESULTS.GRANTED;
           } catch (err) {
               console.warn(err);
               return false;

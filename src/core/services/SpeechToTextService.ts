@@ -5,14 +5,22 @@ import { ModelService } from './ModelService';
 
 const TAG = 'STT_SERVICE';
 
+const MAX_RECORDING_SEC = 300;
+
 export class SpeechToTextService {
   private isLoaded: boolean = false;
   private context: WhisperContext | null = null;
+  private modelPath: string | null = null;
 
   /**
    * Loads the Whisper model directly from a file path.
    */
   async loadModel(modelPath: string): Promise<void> {
+    if (this.context && this.modelPath === modelPath) {
+      return;
+    }
+    // Free the previous model first, contexts are not garbage collected
+    await this.releaseModel();
     const timer = logger.startTimer(TAG, 'Loading Whisper model');
     try {
       logger.info(TAG, `Initializing Whisper context at: ${modelPath}`);
@@ -26,6 +34,7 @@ export class SpeechToTextService {
       this.context = await initWhisper({
         filePath: modelPath,
       });
+      this.modelPath = modelPath;
       this.isLoaded = true;
       logger.info(TAG, 'Whisper model loaded successfully.');
     } catch (e: any) {
@@ -34,6 +43,31 @@ export class SpeechToTextService {
     } finally {
       timer();
     }
+  }
+
+  /**
+   * Records the microphone to a 16 kHz mono WAV file, the only format
+   * `transcribe` can decode. Resolves with a function that stops the recording
+   * once the file is written.
+   */
+  async startRecording(audioPath: string): Promise<() => Promise<void>> {
+    if (!this.context) {
+      throw new Error('Transcription engine not ready.');
+    }
+    const { stop } = await this.context.transcribeRealtime({
+      audioOutputPath: audioPath,
+      realtimeAudioSec: MAX_RECORDING_SEC,
+      // Never reached while recording, so whisper only records here. Live
+      // transcription would be aborted on stop and lose the last words.
+      realtimeAudioMinSec: MAX_RECORDING_SEC,
+      audioSessionOnStartIos: {
+        category: 'PlayAndRecord',
+        options: ['DefaultToSpeaker'],
+        mode: 'Default',
+      },
+      audioSessionOnStopIos: 'restore',
+    });
+    return stop;
   }
 
   /**

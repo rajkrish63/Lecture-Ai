@@ -22,7 +22,6 @@ export class VoiceStore {
                  this.transcriptPreview = text;
                  this.isTranscribing = false;
             });
-            console.log('VoiceStore: Segment transcribed layout flawlessly:', text);
         } catch (e) {
             runInAction(() => {
                 this.isTranscribing = false;
@@ -56,7 +55,9 @@ export class VoiceStore {
       const whisperPath = await modelStore.getModelFullPath(whisperModel);
 
       await this.sttService.loadModel(whisperPath);
-      await this.voiceService.startListening();
+      await this.voiceService.startListening(path =>
+        this.sttService.startRecording(path),
+      );
 
       runInAction(() => {
         this.status = 'recording';

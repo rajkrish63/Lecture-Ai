@@ -18,13 +18,13 @@ export class ModelService {
     destPath: string, 
     metadata: ModelMetadata
   ): Promise<void> {
-    const timer = logger.startTimer(TAG, `Ensuring model: \${assetPath}`);
+    const timer = logger.startTimer(TAG, `Ensuring model: ${assetPath}`);
     
     try {
       const dirPath = destPath.substring(0, destPath.lastIndexOf('/'));
       const dirExists = await FS.exists(dirPath);
       if (!dirExists) {
-        logger.debug(TAG, `Creating directory: \${dirPath}`);
+        logger.debug(TAG, `Creating directory: ${dirPath}`);
         await FS.mkdir(dirPath);
       }
 
@@ -36,26 +36,26 @@ export class ModelService {
         
         // Simple heuristic: if size differs significantly from metadata, it might be corrupted/old
         if (Math.abs(stats.size - metadata.expectedSize) > 1024 * 1024) { // 1MB tolerance
-          logger.warn(TAG, `Model size mismatch. Expected: \${metadata.expectedSize}, Found: \${stats.size}. Re-copying.`);
+          logger.warn(TAG, `Model size mismatch. Expected: ${metadata.expectedSize}, Found: ${stats.size}. Re-copying.`);
           needsCopy = true;
           await FS.unlink(destPath);
         }
       }
 
       if (needsCopy) {
-        logger.info(TAG, `Copying model from assets: \${assetPath} -> \${destPath}`);
+        logger.info(TAG, `Copying model from assets: ${assetPath} -> ${destPath}`);
         await FS.copyFileAssets(assetPath, destPath);
         
         // Final verification after copy
         const finalStats = await FS.stat(destPath);
         if (finalStats.size < metadata.expectedSize * 0.9) { // 10% safety margin
-             throw new Error(`Copied model file is too small (\${finalStats.size} bytes). Asset might be missing or build failed.`);
+             throw new Error(`Copied model file is too small (${finalStats.size} bytes). Asset might be missing or build failed.`);
         }
       } else {
         logger.debug(TAG, 'Model already exists and validated.');
       }
     } catch (e: any) {
-      logger.error(TAG, `Failed to prepare model \${assetPath}`, e);
+      logger.error(TAG, `Failed to prepare model ${assetPath}`, e);
       throw e;
     } finally {
       timer();

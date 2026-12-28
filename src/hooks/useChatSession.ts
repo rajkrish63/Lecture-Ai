@@ -239,11 +239,17 @@ export const useChatSession = (
     console.log(`[CHAT_SESSION] handleSendPress - hasImages: ${hasImages}, isMultimodalEnabled: ${isMultimodalEnabled}`);
 
     const documentChatStore = require('../store/DocumentChatStore').documentChatStore;
-    const hasActiveDocument = !!documentChatStore.activeDocument;
 
     // Get the current session messages BEFORE adding the new user message
     // Use toJS to get a snapshot and avoid MobX reactivity issues
     const currentMessages = toJS(chatSessionStore.currentSessionMessages);
+
+    // The document stays attached for follow-up questions, so only show its
+    // file card on the first message of the chat that uses it.
+    const attachedDocument = documentChatStore.activeDocument;
+    const showDocumentCard =
+      !!attachedDocument &&
+      !currentMessages.some(m => m.metadata?.fileUri === attachedDocument.uri);
 
     // Create the user message with embedded images
     const textMessage: MessageType.Text = {
@@ -258,11 +264,11 @@ export const useChatSession = (
         conversationId: conversationIdRef.current,
         copyable: true,
         multimodal: hasImages, // Mark as multimodal if it has images
-        ...(hasActiveDocument && documentChatStore.activeDocument ? {
-             fileUri: documentChatStore.activeDocument.uri,
-             fileName: documentChatStore.activeDocument.name,
-             fileSize: documentChatStore.activeDocument.size || 0,
-             fileType: documentChatStore.activeDocument.type
+        ...(showDocumentCard ? {
+             fileUri: attachedDocument.uri,
+             fileName: attachedDocument.name,
+             fileSize: attachedDocument.size || 0,
+             fileType: attachedDocument.type
         } : {})
       },
     };
@@ -274,26 +280,6 @@ export const useChatSession = (
     let finalQuestion = message.text;
     const CHAT_TAG = 'CHAT_SESSION';
 
-    // === Dynamic Model Autoloading System ===
-    let targetModelName = 'smollm'; // Default to SmolLM for General Chat / Short responses
-    if (documentChatStore.activeDocumentId) {
-        // If it's a scanned file fallback, use SmolLM; otherwise use Llama for full text accurately
-        targetModelName = (documentChatStore as any).lastUsedOcr ? 'smollm' : 'llama';
-    }
-
-    const preferredModel = modelStore.models.find(m => 
-        m.name.toLowerCase().includes(targetModelName) && m.isDownloaded
-    );
-
-    if (preferredModel && preferredModel.id !== modelStore.activeModelId) {
-         console.log(`[${CHAT_TAG}] Auto-switching model to ${preferredModel.name} for optimal scaling.`);
-         try {
-             await modelStore.initContext(preferredModel);
-         } catch (e) {
-             console.error(`[${CHAT_TAG}] Failed to auto-switch model:`, e);
-         }
-    }
-    
     console.log(`[${CHAT_TAG}] activeDocumentId detected:`, documentChatStore.activeDocumentId);
     if (documentChatStore.activeDocumentId) {
         const embeddingModel = modelStore.models.find(m => m.type === 'Embedding' && m.isDownloaded);
@@ -314,15 +300,11 @@ export const useChatSession = (
                 );
                 chatSessionStore.setIsGenerating(false);
                 modelStore.setInferencing(false);
-                documentChatStore.clearActiveDocument();
                 return; // Halt LLM generation Trigger safe list
             }
         } else {
             console.warn(`[${CHAT_TAG}] No downloaded embedding model found for context injection.`);
         }
-        
-        // Clear active document selection after context injection so it clears from the input item
-        documentChatStore.clearActiveDocument();
     }
 
     // Keep screen awake during completion

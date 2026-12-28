@@ -8,6 +8,12 @@ declare module 'whisper.rn' {
         [key: string]: any;
       }
     ): Promise<{ promise: Promise<{ result: string }> }>;
+    transcribeRealtime(options?: {
+      audioOutputPath?: string;
+      realtimeAudioSec?: number;
+      realtimeAudioMinSec?: number;
+      [key: string]: any;
+    }): Promise<{ stop: () => Promise<void> }>;
     release(): Promise<void>;
   }
 

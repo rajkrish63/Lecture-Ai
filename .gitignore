@@ -35,6 +35,11 @@ local.properties
 !debug.keystore
 .kotlin/
 
+# Local environment (contains secrets)
+.env
+.env.*
+!.env.example
+
 # node.js
 #
 node_modules/

@@ -649,9 +649,8 @@ export const SettingsScreen: React.FC = observer(() => {
                         [
                             { text: "Cancel", style: "cancel" },
                             { text: "Clear", style: "destructive", onPress: async () => {
-                                const { EmbeddingService } = await import('../../core/services/EmbeddingService');
-                                const service = new EmbeddingService();
-                                service.clearCache();
+                                const { documentChatStore } = await import('../../store/DocumentChatStore');
+                                documentChatStore.embeddingService.clearCache();
                                 Alert.alert("Success", "Embedding cache cleared.");
                             }}
                         ]

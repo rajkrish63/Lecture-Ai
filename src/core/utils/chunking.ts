@@ -28,8 +28,9 @@ export function chunkText(text: string, options: ChunkOptions): string[] {
 
     const chunk = text.substring(index, end).trim();
     if (chunk) chunks.push(chunk);
+    // Stop here, otherwise the overlap alone would be emitted as an extra chunk
+    if (end >= text.length) break;
     index = end - overlap;
-    if (index >= text.length) break;
   }
 
   return chunks;

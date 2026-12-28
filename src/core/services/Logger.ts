@@ -2,7 +2,8 @@ type LogLevel = 'DEBUG' | 'INFO' | 'WARN' | 'ERROR';
 
 class Logger {
   private static instance: Logger;
-  private isDevelopment = true; // Could be linked to __DEV__ in React Native
+  // Messages can contain document text and file names, so keep them out of release logs
+  private isDevelopment = __DEV__;
 
   private constructor() {}
 
@@ -15,7 +16,7 @@ class Logger {
 
   private formatMessage(tag: string, message: string, level: LogLevel): string {
     const timestamp = new Date().toISOString().split('T')[1].split('Z')[0]; // HH:mm:ss.sss
-    return `[\${timestamp}] [\${level}] [\${tag}] \${message}`;
+    return `[${timestamp}] [${level}] [${tag}] ${message}`;
   }
 
   debug(tag: string, message: string, ...args: any[]) {
@@ -25,7 +26,9 @@ class Logger {
   }
 
   info(tag: string, message: string, ...args: any[]) {
-    console.log(this.formatMessage(tag, message, 'INFO'), ...args);
+    if (this.isDevelopment) {
+      console.log(this.formatMessage(tag, message, 'INFO'), ...args);
+    }
   }
 
   warn(tag: string, message: string, ...args: any[]) {
@@ -46,11 +49,11 @@ class Logger {
    */
   startTimer(tag: string, label: string): () => void {
     const startTime = Date.now();
-    this.debug(tag, `START: \${label}`);
+    this.debug(tag, `START: ${label}`);
     
     return () => {
       const duration = Date.now() - startTime;
-      this.info(tag, `COMPLETED: \${label} | Duration: \${duration}ms`);
+      this.info(tag, `COMPLETED: ${label} | Duration: ${duration}ms`);
     };
   }
 }

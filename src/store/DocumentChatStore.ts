@@ -8,9 +8,13 @@ import { EmbeddingService } from '../core/services/EmbeddingService';
 import { VectorStoreService } from '../core/services/VectorStoreService';
 import { ContextCompressionService } from '../core/services/ContextCompressionService';
 import { resolveLocalUri } from '../core/utils/fileResolver';
+import { getEmbeddingsDir } from '../core/utils/filePaths';
 import { logger } from '../core/services/Logger';
+import * as FS from '@dr.pogodin/react-native-fs';
 
 const TAG = 'DOCUMENT_CHAT_STORE';
+
+const getDocumentsFile = () => `${getEmbeddingsDir()}/documents.json`;
 
 export class DocumentChatStore {
   documents: Document[] = [];
@@ -28,12 +32,46 @@ export class DocumentChatStore {
   public compressionService = new ContextCompressionService(this.embeddingService);
   public qaService = new DocumentQAService(this.embeddingService, this.vectorStore, this.compressionService);
 
+  /** Resolves once the documents saved by a previous run are loaded. */
+  readonly ready: Promise<void>;
+
   constructor() {
     try {
-      makeAutoObservable(this);
+      makeAutoObservable(this, { ready: false });
       logger.info(TAG, 'DocumentChatStore initialized.');
     } catch (error: any) {
       console.error('Failed to initialize DocumentChatStore', error);
+    }
+    this.ready = this.restoreDocuments();
+  }
+
+  private async restoreDocuments(): Promise<void> {
+    try {
+      if (!(await FS.exists(getDocumentsFile()))) return;
+      const saved = JSON.parse(await FS.readFile(getDocumentsFile(), 'utf8'));
+      if (!Array.isArray(saved.documents)) return;
+      runInAction(() => {
+        this.documents = saved.documents;
+        this.activeDocumentId = saved.activeDocumentId ?? null;
+      });
+    } catch (error) {
+      logger.error(TAG, 'Failed to restore documents', error);
+    }
+  }
+
+  private async persistDocuments(): Promise<void> {
+    try {
+      await FS.mkdir(getEmbeddingsDir());
+      await FS.writeFile(
+        getDocumentsFile(),
+        JSON.stringify({
+          documents: this.documents,
+          activeDocumentId: this.activeDocumentId,
+        }),
+        'utf8',
+      );
+    } catch (error) {
+      logger.error(TAG, 'Failed to save documents', error);
     }
   }
 
@@ -45,6 +83,7 @@ export class DocumentChatStore {
    * Imports a document file and indexes it locally.
    */
   async importDocument(filePath: string, fileName: string, embeddingModelPath: string): Promise<void> {
+      await this.ready;
       runInAction(() => {
           this.isIndexing = true;
           this.indexingStatus = 'Resolving file...';
@@ -99,6 +138,7 @@ export class DocumentChatStore {
                         this.isIndexing = false;
                         this.indexingStatus = '';
                     });
+                    await this.persistDocuments();
                 } finally {
                     await this.embeddingService.releaseModel();
                 }
@@ -240,10 +280,30 @@ export class DocumentChatStore {
       this.activeDocumentId = docId;
       // Clear messages when switching docs or keep them? 
       this.messages = [];
+      this.persistDocuments();
   }
 
   clearActiveDocument() {
       this.activeDocumentId = null;
+      this.persistDocuments();
+  }
+
+  clearError() {
+      this.errorMessage = null;
+  }
+
+  /**
+   * Removes one document and its index entries, leaving all others in place.
+   */
+  async removeDocument(docId: string): Promise<void> {
+      await this.vectorStore.removeDocument(docId);
+      runInAction(() => {
+          this.documents = this.documents.filter(d => d.id !== docId);
+          if (this.activeDocumentId === docId) {
+              this.activeDocumentId = null;
+          }
+      });
+      await this.persistDocuments();
   }
 
   clearMessages() {
@@ -262,6 +322,7 @@ export class DocumentChatStore {
               this.messages = [];
               console.log('DocumentChatStore: All documents and indices cleared.');
           });
+          await this.persistDocuments();
       } catch (error: any) {
           console.error('DocumentChatStore: Failed to clear documents:', error);
           throw error;
